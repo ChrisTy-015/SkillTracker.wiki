@@ -20,16 +20,19 @@ Cahier des Charges de l’Application "SkillTracker"
   
 4. Installation
   4.1 Cloner le dépôt: 
-      git clone : 
 
-
-
-
-
-
-
-
+      Dans le Terminal:
+      git clone : https://github.com/ChrisTy-015/SkillTracker.git
+      cd (nomdudossier)
   
+  4.2 Installation de Express: 
+      
+      npm install express 
+
+  4.3 Démarrage du Server 
+
+      node (server.js)
+
  5. Architecture des Routes API
 
 - Compétences
