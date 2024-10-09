@@ -78,7 +78,7 @@ La base de données gérera les informations suivantes :
 - Étape 1 : Mise en place de l’API REST avec Node.js et Express (compétences, objectifs).
 - Étape 2 : Création de la base de données SQLite pour gérer les compétences et les objectifs.
 - Étape 3 : Développement du front-end avec React.
-- Étape 4 : Ajout des fonctionnalités avancées (quiz, visualisation des progrès).
+- Étape 4 : Ajout des fonctionnalités avancées (visualisation des progrès).
   
 11. Tests et Validation
 - Tests unitaires : Pour chaque fonctionnalité majeure (ajout de compétence, mise à jour des objectifs, soumission de quiz).
