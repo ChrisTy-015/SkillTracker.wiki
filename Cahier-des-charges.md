@@ -3,45 +3,36 @@ Cahier des Charges de l’Application "SkillTracker"
 
 
 1. Introduction
-L’application "SkillTracker" a pour but d’aider les étudiants en développement web à suivre et documenter leur acquisition de compétences. Elle permet de planifier des objectifs d’apprentissage, de visualiser les progrès réalisés, et de renforcer les connaissances via des quiz interactifs. Ce projet permet également aux étudiants de mettre en pratique leurs compétences techniques sur Node.js et React.
+
+"SkillTracker" est une plateforme permettant aux étudiants en développement web de suivre et documenter leur progression dans l’apprentissage des compétences techniques. L'application intègre une planification d'objectifs, un suivi visuel des progrès, et des quiz pour évaluer les compétences
 
 2. Objectifs
 - Permettre aux utilisateurs (étudiants) de suivre leur progression dans l’apprentissage de compétences en développement web, aussi bien sur le back-end que le front-end.
 - Offrir une interface intuitive pour la gestion des compétences et des objectifs d’apprentissage.
 - Motiver les utilisateurs via des quiz interactifs pour évaluer leurs compétences.
-- Utiliser des technologies modernes comme Node.js (back-end) et React (front-end).
+- Utiliser des technologies modernes comme Node.js, npm et SQLite et React.
 
-3. Technologies Utilisées**
+3. Technologies Utilisées
 - Back-End : Node.js, Express.js, SQLite.
 - Front-End : React, CSS (ou framework CSS au choix).
-- Base de données** : SQLite pour stocker les compétences, les objectifs et les résultats des quiz.
+- Base de données : SQLite pour stocker les compétences, les objectifs et les résultats des quiz.
 - API REST : Gestion des compétences, objectifs et quiz.
   
-4. Fonctionnalités Principales
+4. Installation
+  4.1 Cloner le dépôt: 
+      git clone : 
 
- 4.1 Suivi des compétences
 
-- Ajouter une compétence : L’utilisateur peut ajouter des compétences à suivre (ex. : "Maîtriser Express.js", "Apprendre les hooks en React").
-- Mise à jour de la progression : Pour chaque compétence, l’utilisateur peut indiquer son niveau d’avancement (débutant, intermédiaire, avancé).
-- Suppression d'une compétence : L’utilisateur peut retirer une compétence une fois celle-ci maîtrisée ou non pertinente.
 
-4.2 Planification des objectifs d'apprentissage
-- Définir des objectifs : L’utilisateur peut définir des objectifs hebdomadaires ou mensuels (ex. : "Terminer un tutoriel d’Express.js en une semaine").
-- Notifications (simulées) : Envoi de rappels à l’utilisateur pour suivre ses objectifs. Les notifications seront simulées avec des setTimeout.
-- Suivi des objectifs : Marquer un objectif comme atteint ou en cours.
 
- 4.3 Visualisation des progrès
-- Tableau de bord : Interface récapitulative pour visualiser les compétences en cours d’acquisition avec leur niveau d’avancement.
-- Graphiques : Affichage sous forme de barres de progression ou graphiques pour rendre la progression plus visuelle.
-- Classement des compétences : Organiser les compétences selon leur niveau d'avancement ou les objectifs atteints.
 
- 4.4 Quiz pour évaluer les compétences
-- Quiz dynamiques : Génération de quiz en QCM sur des compétences spécifiques (ex. : JavaScript, React, Node.js).
-- Résultats des quiz : Les résultats influencent la progression des compétences dans l'application et sont affichés dans un historique personnel.
+
+
+
   
  5. Architecture des Routes API
 
-- Compétences**
+- Compétences
   - `POST /skills` : Ajouter une nouvelle compétence.
   - `GET /skills` : Récupérer la liste des compétences de l’utilisateur.
   - `PUT /skills/:id` : Mettre à jour le niveau de progression d'une compétence.
