@@ -35,11 +35,11 @@ Cahier des Charges de l’Application "SkillTracker"
 
  5. Architecture des Routes API
 
-- Compétences
-  - `POST /skills` : Ajouter une nouvelle compétence.
-  - `GET /skills` : Récupérer la liste des compétences de l’utilisateur.
-  - `PUT /skills/:id` : Mettre à jour le niveau de progression d'une compétence.
-  - `DELETE /skills/:id` : Supprimer une compétence.
+- Tâches 
+ - POST /tasks : Ajouter une nouvelle tâche à un objectif.
+ - GET /tasks : Récupérer toutes les tâches.
+ - PUT /tasks/:id : Mettre à jour une tâche (statut, description, etc.).
+ - DELETE /tasks/:id : Supprimer une tâche.
 
 - Objectifs
   - `POST /goals` : Ajouter un objectif lié à une compétence.
